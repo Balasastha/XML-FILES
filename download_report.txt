@@ -1,0 +1,73 @@
+ArduPilot parameter XML download report
+=======================================
+
+Requested version range: 4.2.3 to 4.7.0
+Output filename: apm.pdef.xml
+Server root: https://autotest.ardupilot.org/Parameters
+
+Vehicle: Copter
+---------------
+Available versions: 4.2.3, 4.2.4, 4.3.0, 4.3.1, 4.3.2, 4.3.3, 4.3.4, 4.3.5, 4.3.6, 4.3.7, 4.3.8, 4.4.0, 4.4.1, 4.4.2, 4.4.3, 4.4.4, 4.5.0, 4.5.1, 4.5.2, 4.5.3, 4.5.4, 4.5.5, 4.5.6, 4.5.7, 4.6.0
+Downloaded versions: 4.2.3, 4.2.4, 4.3.0, 4.3.1, 4.3.2, 4.3.3, 4.3.4, 4.3.5, 4.3.6, 4.3.7, 4.3.8, 4.4.0, 4.4.1, 4.4.2, 4.4.3, 4.4.4, 4.5.0, 4.5.1, 4.5.2, 4.5.3, 4.5.4, 4.5.5, 4.5.6, 4.5.7, 4.6.0
+Already existing versions: None
+Failed versions: None
+Current/latest downloaded: True
+Current/latest already existed: False
+Error: None
+
+Vehicle: Plane
+--------------
+Available versions: 4.3.0, 4.3.1, 4.3.2, 4.3.3, 4.3.4, 4.3.5, 4.3.7, 4.3.8, 4.4.0, 4.4.1, 4.4.2, 4.4.3, 4.4.4, 4.5.0, 4.5.1, 4.5.2, 4.5.3, 4.5.4, 4.5.5, 4.5.6, 4.5.7, 4.6.0
+Downloaded versions: 4.3.0, 4.3.1, 4.3.2, 4.3.3, 4.3.4, 4.3.5, 4.3.7, 4.3.8, 4.4.0, 4.4.1, 4.4.2, 4.4.3, 4.4.4, 4.5.0, 4.5.1, 4.5.2, 4.5.3, 4.5.4, 4.5.5, 4.5.6, 4.5.7, 4.6.0
+Already existing versions: None
+Failed versions: None
+Current/latest downloaded: True
+Current/latest already existed: False
+Error: None
+
+Vehicle: Rover
+--------------
+Available versions: 4.2.3, 4.4.0, 4.5.0, 4.5.1, 4.5.2, 4.5.3, 4.5.4, 4.5.5, 4.5.6, 4.5.7, 4.6.0
+Downloaded versions: 4.2.3, 4.4.0, 4.5.0, 4.5.1, 4.5.2, 4.5.3, 4.5.4, 4.5.5, 4.5.6, 4.5.7, 4.6.0
+Already existing versions: None
+Failed versions: None
+Current/latest downloaded: True
+Current/latest already existed: False
+Error: None
+
+Vehicle: Sub
+------------
+Available versions: 4.5.0, 4.5.1, 4.5.3
+Downloaded versions: 4.5.0, 4.5.1, 4.5.3
+Already existing versions: None
+Failed versions: None
+Current/latest downloaded: True
+Current/latest already existed: False
+Error: None
+
+Vehicle: Tracker
+----------------
+Available versions: 4.5.0, 4.5.1, 4.5.2, 4.5.3, 4.5.4, 4.5.5, 4.5.6, 4.5.7, 4.6.0
+Downloaded versions: 4.5.0, 4.5.1, 4.5.2, 4.5.3, 4.5.4, 4.5.5, 4.5.6, 4.5.7, 4.6.0
+Already existing versions: None
+Failed versions: None
+Current/latest downloaded: True
+Current/latest already existed: False
+Error: None
+
+Vehicle: Blimp
+--------------
+Available versions: None
+Downloaded versions: None
+Already existing versions: None
+Failed versions: None
+Current/latest downloaded: True
+Current/latest already existed: False
+Error: None
+
+Overall totals
+--------------
+Available versioned files: 70
+New versioned downloads: 70
+Existing versioned files: 0
+Failed versioned downloads: 0
